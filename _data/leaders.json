@@ -6902,13 +6902,6 @@
         "group_url": "https://owasp.org/www-chapter-zhytomyr/"
     },
     {
-        "name": "Quinn Turner",
-        "email": "quinn.turner@owasp.org",
-        "group": "OWASP-js",
-        "group-type": "project",
-        "group_url": "https://owasp.org/www-project--js/"
-    },
-    {
         "name": "Ryan Boyle",
         "email": "ryan.boyle@owasp.org",
         "group": "OWASP Access Log Parser",
@@ -8706,6 +8699,13 @@
         "group": "OWASP OT Top10 Vulnerabilities Demonstrator Project",
         "group-type": "project",
         "group_url": "https://owasp.org/www-project-ot-top10-vulnerabilities-demonstrator/"
+    },
+    {
+        "name": "Quinn Turner",
+        "email": "quinn.turner@owasp.org",
+        "group": "OWASP-js",
+        "group-type": "project",
+        "group_url": "https://owasp.org/www-project-owasp-js/"
     },
     {
         "name": "Abraham Aranguren (7a)",
