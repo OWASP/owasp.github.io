@@ -326,7 +326,7 @@ window.addEventListener('load', function () {
             student: this.student,
             currency: 'usd'
           };
-          axios.post('https://owaspadmin.azurewebsites.net/api/CreateCheckoutSession?code=ulMNYVfgzBytI1adat1lS6MQ3NabtwKE4IgCJ8yKuhvbFoQh6nOYaw==', postData)
+          axios.post('https://owaspadmin.azurewebsites.net/api/CreateCheckoutSession', postData)
             .then(function (response) {
               stripe.redirectToCheckout({
                 sessionId: response.data.data.session_id
@@ -373,8 +373,8 @@ window.addEventListener('load', function () {
             currency: 'usd'
           };
           let errors = {}
-          // so instead of this...just create the membership? https://owaspadmin.azurewebsites.net/api/IsLeaderByEmail?code=yGSVCT1EaQHhLsVhbF6zEiOUninaB/jT4CIO9OyNdqg7lVmr8J4jLA==
-          axios.post('https://owaspadmin.azurewebsites.net/api/CreateForceMajeureMembership?code=GA5kUqmhhi7E3y6qBNPVNd_xq0jKEdM_cL9jG_k2mQ50AzFuOufHAA==', postData)
+          // so instead of this...just create the membership? https://owaspadmin.azurewebsites.net/api/IsLeaderByEmail
+          axios.post('https://owaspadmin.azurewebsites.net/api/CreateForceMajeureMembership', postData)
             .then(response => {
               
               if(response.data.error){
@@ -444,8 +444,8 @@ window.addEventListener('load', function () {
             currency: 'usd'
           };
           let errors = {}
-          // so instead of this...just create the membership? https://owaspadmin.azurewebsites.net/api/IsLeaderByEmail?code=yGSVCT1EaQHhLsVhbF6zEiOUninaB/jT4CIO9OyNdqg7lVmr8J4jLA==
-          axios.post('https://owaspadmin.azurewebsites.net/api/CreateLeaderMembership?code=4ooIeXPupxNPTpIXRsPEiIDEhpeuTmr9wmsURjLHXCm3YFozQHfNwA==', postData)
+          // so instead of this...just create the membership? https://owaspadmin.azurewebsites.net/api/IsLeaderByEmail
+          axios.post('https://owaspadmin.azurewebsites.net/api/CreateLeaderMembership', postData)
             .then(response => {
               
               if(response.data.error){
