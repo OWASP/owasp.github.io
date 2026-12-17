@@ -233,7 +233,7 @@ window.addEventListener('load', function () {
             checkout_type: 'manage_membership',
             email: vm.email
           };
-          axios.post('https://owaspadmin.azurewebsites.net/api/CreateCheckoutSession?code=ulMNYVfgzBytI1adat1lS6MQ3NabtwKE4IgCJ8yKuhvbFoQh6nOYaw==', postData)
+          axios.post('https://owaspadmin.azurewebsites.net/api/CreateCheckoutSession', postData)
             .then(function (response) {
               vm.state = 'submitted';
             })
@@ -267,7 +267,7 @@ window.addEventListener('load', function () {
           token: this.token,
           action: 'info'
         };
-        axios.post('https://owaspadmin.azurewebsites.net/api/billingmanagement?code=WDLIYfCkkBzaaanneE6Yzr3mld/GNnDIHVIoUo0XPvLae3AU2lfMAA==', postData)
+        axios.post('https://owaspadmin.azurewebsites.net/api/billingmanagement', postData)
           .then(function (response) {
             vm.userData = response.data.data;
             vm.loadingUserData = false;
@@ -293,7 +293,7 @@ window.addEventListener('load', function () {
           email: vm.chosen_email
         };
         
-        axios.post('https://owaspadmin.azurewebsites.net/api/provisionemail?code=KpGlIqooyYW3GYEHuYTYzRmwSiVbeGQ4xRRarY7UWhBLwoRASFVn3g==', postData)
+        axios.post('https://owaspadmin.azurewebsites.net/api/provisionemail', postData)
           .then(function (response) {
                 vm.userData.emaillist = []
                 vm.provision_email_message = true
@@ -315,7 +315,7 @@ window.addEventListener('load', function () {
           const postData = {
             token: sessionId
           };
-          axios.post('https://owaspadmin.azurewebsites.net/api/CancelSubscription?code=Wo2wqKKpOMZP0LycmMGWLl3z8wGqK0BoIPRL/3At9W31ZnHZSRn8xw==', postData)
+          axios.post('https://owaspadmin.azurewebsites.net/api/CancelSubscription', postData)
             .then(function (response) {
               vm.loadingUserData = true;
               vm.getMemberInfo();
